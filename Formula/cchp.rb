@@ -6,23 +6,23 @@ class Cchp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.3/cchp_0.1.3_darwin_arm64.tar.gz"
-      sha256 "fa8ed2774d1a85f7fecd20ebeca877d9de875a6edb048976edad0d54f1ffc932"
+      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.4/cchp_0.1.4_darwin_arm64.tar.gz"
+      sha256 "62a0fd84464ba477ee96d6367a8ed684f9d863378bfa02edd0ed885aba66d142"
     end
     on_intel do
-      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.3/cchp_0.1.3_darwin_amd64.tar.gz"
-      sha256 "a9e023f6fdc4ed0b7d35bb198a7a191931ba718a0be10507c28364defe2d2dd5"
+      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.4/cchp_0.1.4_darwin_amd64.tar.gz"
+      sha256 "90034f0ef78dcd985f27054504ea8aebdc42c0974577bc150c3e17c28d4cfcce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.3/cchp_0.1.3_linux_arm64.tar.gz"
-      sha256 "e6917fb7e21e3ace9cb53fcc65451e0dbda3ef20ec1dc67db3590dfd89511445"
+      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.4/cchp_0.1.4_linux_arm64.tar.gz"
+      sha256 "10c8f35cd7440565f517ee074c6f449ca9e0bbf21043250d5a51d7d8134ce608"
     end
     on_intel do
-      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.3/cchp_0.1.3_linux_amd64.tar.gz"
-      sha256 "6e4f98275502ba25432fde15b40a2100be882aac08c96522ef004fccc429bf66"
+      url "https://github.com/CCH-HQ/cchp-cli/releases/download/v0.1.4/cchp_0.1.4_linux_amd64.tar.gz"
+      sha256 "0b36084496d8883aef321ee04d24453c607136249b5914844a3c35bf6b00b877"
     end
   end
 
